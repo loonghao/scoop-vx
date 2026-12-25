@@ -1,12 +1,12 @@
 {
-  "version": "0.9.40",
+  "version": "0.9.42",
   "description": "Universal development tool manager - run any dev tool with automatic runtime management",
   "homepage": "https://github.com/vx-org/vx",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/vx-org/vx/releases/download/v0.9.40/vx-x86_64-pc-windows-msvc.zip",
-      "hash": "d13fe6008327fdce942b957931e597ab7eb5873c13d48186227dcc046dbd80d4"
+      "url": "https://github.com/vx-org/vx/releases/download/v0.9.42/vx-x86_64-pc-windows-msvc.zip",
+      "hash": "2c4e5d18e4ed1de894bea2052c7c4c09163f1bf555653962bc5bdc33ab74c171"
     }
   },
   "bin": "vx.exe",
